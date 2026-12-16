@@ -64,12 +64,12 @@ To explore the cleaned dataset, identify patterns and trends, answer business-re
 
 ### 1. Exploratory Data Analysis (EDA) Report.
 
-[**View Report**](Task%202/Finalized/ApexPlanet_Task_2_EDA_Report.pdf)
+[**View Report**](/Finalized/ApexPlanet_Task_2_EDA_Report.pdf)
 
 ### 2. SQL Business Analysis Queries.
 
 
-[**View Qeuries**](Task%202/Finalized/ApexPlanet_Task_2_SQL_Analysis.sql)
+[**View Qeuries**](/Finalized/ApexPlanet_Task_2_SQL_Analysis.sql)
 ### 3. Statistical Analysis and Visualizations.
 
 
