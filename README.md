@@ -73,7 +73,7 @@ To explore the cleaned dataset, identify patterns and trends, answer business-re
 ### 3. Statistical Analysis and Visualizations.
 
 
-![Static Report](/Task%202/Finalized/ApexPlanet_Task_2_Dashboard_Mockup.png)
+![Static Report](/Finalized/ApexPlanet_Task_2_Dashboard_Mockup.png)
 
 
 ### Outcome
